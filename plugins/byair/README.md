@@ -15,6 +15,19 @@ An existing byAir account and an active byAir Pro subscription are required to r
 
 The common MCP endpoint is `https://api.byairapp.com/mcp`. The package contains this public URL and uses OAuth; it does not contain a personal API key or reviewer credentials.
 
+## Actions that change or share data
+
+The connected MCP server can perform these actions in your byAir account:
+
+- Add tracked flights or create manual flight records; edit flight details, personal booking details and notes; change flight and friend notification settings; skip a flight phase.
+- Remove tracked flights from the connected user's byAir account. This removes the saved tracking record.
+- Rename trips, update trip purpose, and merge or split trips.
+- Create or retrieve a friends invitation and connect a byAir friend using an invite code. These actions change the account's invitations and friendship connections. Shared-flight access follows byAir's sharing rules.
+- Generate share links for flight details and return them in the conversation. These links are not sent to anyone automatically.
+- Email a flight-history export to the recipient address supplied in the request.
+
+These actions can change or remove saved byAir data, establish friend connections, or send flight data by email. The skills use the permissions of the connected byAir account.
+
 ## What the connection does
 
 The skills retrieve relevant flight, trip, airport and recorded-history data from byAir. An itinerary import previews matched flights and asks for confirmation before adding tracking. Requests to the byAir MCP service can include search terms, dates, flight or trip identifiers, statistics references, and parameters for the tracking changes or email exports you request. Results are returned to your AI assistant through that connection. An explicitly requested export is sent by byAir to the email address you provide; a share link is returned without automatically sending it to anyone. These skills do not run local commands, install software or invoke additional connectors.
