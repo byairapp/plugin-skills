@@ -1,7 +1,8 @@
 {
   "name": "byair",
-  "version": "0.2.0",
-  "description": "Add and manage your flights, check friends' flights, organize trips, and explore your flight history with byAir.",
+  "displayName": "byAir",
+  "version": "0.2.1",
+  "description": "Get ready for your next flight, organize your trips, and explore your travel history.",
   "author": {
     "name": "BYAIRAPP SL",
     "email": "connect@byairapp.com",
